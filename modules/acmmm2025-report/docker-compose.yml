@@ -1,0 +1,16 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:80"
+    volumes:
+      - ./.env:/code/.env
+
+      - ./query_dataset:/code/query_dataset
+
+      - ./google_application_credentials.json:/code/google_application_credentials.json
+
+    env_file:
+      - ./.env
+
+    restart: unless-stopped

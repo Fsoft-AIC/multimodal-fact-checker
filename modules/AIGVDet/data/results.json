@@ -1,0 +1,7 @@
+{
+  "sample_real": {
+    "video_name": "sample_real.mp4",
+    "authentic_confidence_score": 0.9959,
+    "synthetic_confidence_score": 0.0041
+  }
+}
